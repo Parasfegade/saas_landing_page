@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Nova SaaS - The ultimate platform to automate your workflow and scale revenue.">
+    <title>Nova SaaS | Future of Automation</title>
+    
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-YOUR-ID-HERE"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'UA-YOUR-ID-HERE');
+    </script>
+</head>
+<body>
+
+    <div class="shape shape-1"></div>
+    <div class="shape shape-2"></div>
+
+    <nav class="glass-nav">
+        <div class="logo"><i class="fas fa-rocket"></i> Nova</div>
+        <ul class="nav-links">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#testimonials">Stories</a></li>
+            <li><a href="#contact" class="btn-nav">Get Started</a></li>
+        </ul>
+    </nav>
+
+    <section id="hero">
+        <div class="container split-layout">
+            <div class="hero-text" data-aos="fade-right">
+                <h1>Scale Your Business <br> <span class="gradient-text">Without Limits</span></h1>
+                <p>The AI-powered platform that automates your workflow, secures your data, and boosts revenue by 300%.</p>
+                <div class="hero-btns">
+                    <a href="#contact" class="btn-primary">Start Free Trial <i class="fas fa-arrow-right"></i></a>
+                    <a href="#features" class="btn-secondary"><i class="fas fa-play"></i> Watch Demo</a>
+                </div>
+            </div>
+            <div class="hero-image" data-aos="fade-left">
+                <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=1000&auto=format&fit=crop" alt="Dashboard Preview">
+                <div class="floating-card">
+                    <i class="fas fa-chart-line"></i>
+                    <span>+240% Growth</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="features">
+        <div class="container">
+            <h2 data-aos="fade-up">Powerful Features</h2>
+            <div class="grid-3">
+                <div class="feature-card glass-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="icon-box"><i class="fas fa-bolt"></i></div>
+                    <h3>Lightning Fast</h3>
+                    <p>Optimized for speed with edge-computing technology to deliver results instantly.</p>
+                </div>
+                <div class="feature-card glass-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="icon-box"><i class="fas fa-shield-alt"></i></div>
+                    <h3>Bank-Grade Security</h3>
+                    <p>Your data is encrypted with AES-256 bit standards. We prioritize your privacy.</p>
+                </div>
+                <div class="feature-card glass-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="icon-box"><i class="fas fa-magic"></i></div>
+                    <h3>AI Automation</h3>
+                    <p>Let our neural networks handle the repetitive tasks while you focus on strategy.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="pricing">
+        <div class="container">
+            <h2 data-aos="fade-up">Simple Pricing</h2>
+            <div class="grid-3">
+                <div class="pricing-card glass-card" data-aos="zoom-in" data-aos-delay="100">
+                    <h3>Starter</h3>
+                    <div class="price">$29<span>/mo</span></div>
+                    <ul>
+                        <li><i class="fas fa-check"></i> 5 Projects</li>
+                        <li><i class="fas fa-check"></i> Basic Analytics</li>
+                        <li><i class="fas fa-check"></i> Email Support</li>
+                    </ul>
+                    <button class="btn-outline">Choose Plan</button>
+                </div>
+                <div class="pricing-card glass-card popular" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="badge">Best Value</div>
+                    <h3>Pro</h3>
+                    <div class="price">$79<span>/mo</span></div>
+                    <ul>
+                        <li><i class="fas fa-check"></i> Unlimited Projects</li>
+                        <li><i class="fas fa-check"></i> AI Integration</li>
+                        <li><i class="fas fa-check"></i> 24/7 Priority Support</li>
+                    </ul>
+                    <button class="btn-primary">Choose Plan</button>
+                </div>
+                <div class="pricing-card glass-card" data-aos="zoom-in" data-aos-delay="300">
+                    <h3>Enterprise</h3>
+                    <div class="price">Custom</div>
+                    <ul>
+                        <li><i class="fas fa-check"></i> Dedicated Server</li>
+                        <li><i class="fas fa-check"></i> Custom API Access</li>
+                        <li><i class="fas fa-check"></i> Account Manager</li>
+                    </ul>
+                    <button class="btn-outline">Contact Us</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonials">
+        <div class="container">
+            <h2 data-aos="fade-up">What Clients Say</h2>
+            <div class="grid-3">
+                <div class="glass-card testimonial-card" data-aos="flip-left" data-aos-delay="100">
+                    <p>"This platform completely changed how we handle our daily operations. Highly recommended!"</p>
+                    <div class="user-info">
+                        <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="User">
+                        <span>Sarah Jenkins <br><small>CEO, TechFlow</small></span>
+                    </div>
+                </div>
+                <div class="glass-card testimonial-card" data-aos="flip-left" data-aos-delay="200">
+                    <p>"The AI automation features alone saved us 20 hours a week. It pays for itself."</p>
+                    <div class="user-info">
+                        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="User">
+                        <span>David Lee <br><small>Founder, StartUpX</small></span>
+                    </div>
+                </div>
+                <div class="glass-card testimonial-card" data-aos="flip-left" data-aos-delay="300">
+                    <p>"Incredible support team and a UI that is actually intuitive to use. 10/10."</p>
+                    <div class="user-info">
+                        <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="User">
+                        <span>Elena Rodriguez <br><small>CTO, SoftServe</small></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="container split-layout">
+            <div class="contact-info" data-aos="fade-right">
+                <h2>Ready to Launch?</h2>
+                <p>Join 10,000+ companies transforming their workflow today.</p>
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <span>support@novasaas.com</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>San Francisco, CA</span>
+                </div>
+            </div>
+            <form id="contactForm" class="glass-card" data-aos="fade-left">
+                <h3>Get Early Access</h3>
+                <div class="input-group">
+                    <i class="fas fa-user"></i>
+                    <input type="text" id="name" placeholder="Full Name" required>
+                </div>
+                <div class="input-group">
+                    <i class="fas fa-envelope"></i>
+                    <input type="email" id="email" placeholder="Email Address" required>
+                </div>
+                <div class="input-group">
+                    <i class="fas fa-comment"></i>
+                    <textarea id="message" placeholder="Tell us about your needs"></textarea>
+                </div>
+                <button type="submit" class="btn-primary">Join Waitlist</button>
+                <p id="formStatus"></p>
+            </form>
+        </div>
+    </section>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+    <script>
+        AOS.init({ duration: 1000, once: true });
+    </script>
+</body>
+</html>

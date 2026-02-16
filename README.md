@@ -199,7 +199,3 @@ For issues or improvements:
 - A/B testing framework
 - Advanced analytics integration
 - CRM integration (Pipedrive, HubSpot)
-
----
-
-**Happy Landing! 🚀**
